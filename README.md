@@ -37,7 +37,7 @@ A lightweight one-page blog built with Vanilla PHP, MySQL, Bootstrap, and jQuery
 
 Clone the repository or download and extract the files into your web root folder (e.g., htdocs/ for XAMPP or www/ for Laragon).
 
-git clone https://github.com/yourname/simple-blog.git
+git clone https://github.com/murs94/atlantis-simple-blog.git
 
 ### 2. Create Database
 
